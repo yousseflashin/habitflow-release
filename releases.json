@@ -2,6 +2,34 @@
   "appName": "NEXUS — OS of Life",
   "releases": [
     {
+      "version": "1.2.10",
+      "date": "2026-11-29",
+      "highlight": "Executive Wallet with Income & Expense Cashflow across Monthly, Quarterly, and Yearly timeframes.",
+      "notes": [
+        "Executive Wallet with Income & Expense Cashflow across Monthly, Quarterly, and Yearly timeframes.",
+        "Google Calendar style multi-view master calendar (Month, Week, Day, Schedule).",
+        "Real-time bi-directional synchronization and cross-platform notification engine."
+      ],
+      "downloads": [
+        {
+          "platform": "android",
+          "fileName": "nexus-v1.2.10-android.apk",
+          "downloadUrl": "https://github.com/yousseflashin/habitflow-release/releases/download/v1.2.10/nexus-v1.2.10-android.apk",
+          "fileSize": "11.9 MB",
+          "sha256": "7be380e313892acd09789a9c135a21d85c97ff4fdc2fe5ad31fc4a2b06fa9c0e",
+          "installHint": "Requires Android 7.0 (API 24)+. Allow 'Install unknown apps' when prompted."
+        },
+        {
+          "platform": "linux",
+          "fileName": "nexus-v1.2.10-linux-x64.AppImage",
+          "downloadUrl": "https://github.com/yousseflashin/habitflow-release/releases/download/v1.2.10/nexus-v1.2.10-linux-x64.AppImage",
+          "fileSize": "142.5 MB",
+          "sha256": "0047261aa15f4dd07039bad34d9bed668afc8389071632a98df81731fea4bbad",
+          "installHint": "Make executable (chmod +x nexus-v1.2.10-linux-x64.AppImage) and run directly. Single-file standalone binary."
+        }
+      ]
+    },
+    {
       "version": "1.2.9",
       "date": "2026-11-29",
       "highlight": "Executive Wallet with Income & Expense Cashflow across Monthly, Quarterly, and Yearly timeframes.",
