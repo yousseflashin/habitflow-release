@@ -1,0 +1,5 @@
+# Binary packages are hosted on GitHub Releases, never in git history
+downloads/
+*.apk
+*.AppImage
+*.zip

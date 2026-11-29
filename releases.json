@@ -1,0 +1,288 @@
+{
+  "appName": "NEXUS — OS of Life",
+  "releases": [
+    {
+      "version": "1.2.9",
+      "date": "2026-11-29",
+      "highlight": "Executive Wallet with Income & Expense Cashflow across Monthly, Quarterly, and Yearly timeframes.",
+      "notes": [
+        "Executive Wallet with Income & Expense Cashflow across Monthly, Quarterly, and Yearly timeframes.",
+        "Google Calendar style multi-view master calendar (Month, Week, Day, Schedule).",
+        "Real-time bi-directional synchronization and cross-platform notification engine."
+      ],
+      "downloads": [
+        {
+          "platform": "android",
+          "fileName": "nexus-v1.2.9-android.apk",
+          "downloadUrl": "https://github.com/yousseflashin/habitflow-release/releases/download/v1.2.9/nexus-v1.2.9-android.apk",
+          "fileSize": "11.8 MB",
+          "sha256": "4085da421e1824930644599150d6f83f9c09cbd1ddffbe15bbe332c9324514a7",
+          "installHint": "Requires Android 7.0 (API 24)+. Allow 'Install unknown apps' when prompted."
+        },
+        {
+          "platform": "linux",
+          "fileName": "nexus-v1.2.9-linux-x64.AppImage",
+          "downloadUrl": "https://github.com/yousseflashin/habitflow-release/releases/download/v1.2.9/nexus-v1.2.9-linux-x64.AppImage",
+          "fileSize": "142.5 MB",
+          "sha256": "a1ff556d1b5ab7b368b6f1536bd67b344c13f2c43b55eadcc206d0ce64b36381",
+          "installHint": "Make executable (chmod +x nexus-v1.2.9-linux-x64.AppImage) and run directly. Single-file standalone binary."
+        }
+      ]
+    },
+    {
+      "version": "1.2.8",
+      "date": "2026-11-29",
+      "highlight": "Executive Wallet with Income & Expense Cashflow across Monthly, Quarterly, and Yearly timeframes.",
+      "notes": [
+        "Executive Wallet with Income & Expense Cashflow across Monthly, Quarterly, and Yearly timeframes.",
+        "Google Calendar style multi-view master calendar (Month, Week, Day, Schedule).",
+        "Real-time bi-directional synchronization and cross-platform notification engine."
+      ],
+      "downloads": [
+        {
+          "platform": "android",
+          "fileName": "nexus-v1.2.8-android.apk",
+          "downloadUrl": "https://github.com/yousseflashin/habitflow-release/releases/download/v1.2.8/nexus-v1.2.8-android.apk",
+          "fileSize": "11.8 MB",
+          "sha256": "795cb9ee56246bd394fb80176cab5caa042f8aaead67ccc4f2ba18f7310c7fd0",
+          "installHint": "Requires Android 7.0 (API 24)+. Allow 'Install unknown apps' when prompted."
+        },
+        {
+          "platform": "linux",
+          "fileName": "nexus-v1.2.8-linux-x64.AppImage",
+          "downloadUrl": "https://github.com/yousseflashin/habitflow-release/releases/download/v1.2.8/nexus-v1.2.8-linux-x64.AppImage",
+          "fileSize": "142.5 MB",
+          "sha256": "94206fd85e5d68ec3c6c3e84373cbbc582732e1219a620df1a24d10b0cdd29ba",
+          "installHint": "Make executable (chmod +x nexus-v1.2.8-linux-x64.AppImage) and run directly. Single-file standalone binary."
+        }
+      ]
+    },
+    {
+      "version": "1.2.7",
+      "date": "2026-11-29",
+      "highlight": "Executive Wallet with Income & Expense Cashflow across Monthly, Quarterly, and Yearly timeframes.",
+      "notes": [
+        "Executive Wallet with Income & Expense Cashflow across Monthly, Quarterly, and Yearly timeframes.",
+        "Google Calendar style multi-view master calendar (Month, Week, Day, Schedule).",
+        "Real-time bi-directional synchronization and cross-platform notification engine."
+      ],
+      "downloads": [
+        {
+          "platform": "android",
+          "fileName": "nexus-v1.2.7-android.apk",
+          "downloadUrl": "https://github.com/yousseflashin/habitflow-release/releases/download/v1.2.7/nexus-v1.2.7-android.apk",
+          "fileSize": "11.8 MB",
+          "sha256": "e625b8722dc05cc03d8e5625493c028e19e4954760a0cae7961d5ce85b7a8b50",
+          "installHint": "Requires Android 7.0 (API 24)+. Allow 'Install unknown apps' when prompted."
+        },
+        {
+          "platform": "linux",
+          "fileName": "nexus-v1.2.7-linux-x64.AppImage",
+          "downloadUrl": "https://github.com/yousseflashin/habitflow-release/releases/download/v1.2.7/nexus-v1.2.7-linux-x64.AppImage",
+          "fileSize": "142.5 MB",
+          "sha256": "0c8f4ec8f2236a3ea6078e05661df82f9ad5260bb07266064e6ea8920f2ec736",
+          "installHint": "Make executable (chmod +x nexus-v1.2.7-linux-x64.AppImage) and run directly. Single-file standalone binary."
+        }
+      ]
+    },
+    {
+      "version": "1.2.6",
+      "date": "2026-11-28",
+      "highlight": "Executive Wallet with Income & Expense Cashflow across Monthly, Quarterly, and Yearly timeframes.",
+      "notes": [
+        "Executive Wallet with Income & Expense Cashflow across Monthly, Quarterly, and Yearly timeframes.",
+        "Google Calendar style multi-view master calendar (Month, Week, Day, Schedule).",
+        "Real-time bi-directional synchronization and cross-platform notification engine."
+      ],
+      "downloads": [
+        {
+          "platform": "android",
+          "fileName": "nexus-v1.2.6-android.apk",
+          "downloadUrl": "https://github.com/yousseflashin/habitflow-release/releases/download/v1.2.6/nexus-v1.2.6-android.apk",
+          "fileSize": "11.8 MB",
+          "sha256": "cfe6b0f37baade5fcae6940e828c2fe478ba7bb317be0f4e2f98ea3c90ac3eb2",
+          "installHint": "Requires Android 7.0 (API 24)+. Allow 'Install unknown apps' when prompted."
+        },
+        {
+          "platform": "linux",
+          "fileName": "nexus-v1.2.6-linux-x64.AppImage",
+          "downloadUrl": "https://github.com/yousseflashin/habitflow-release/releases/download/v1.2.6/nexus-v1.2.6-linux-x64.AppImage",
+          "fileSize": "142.4 MB",
+          "sha256": "e36ab5a6a95179d85855dbc9c2c7d2cf92de9616a4639fb4e66e6d3a9008d319",
+          "installHint": "Make executable (chmod +x nexus-v1.2.6-linux-x64.AppImage) and run directly. Single-file standalone binary."
+        }
+      ]
+    },
+    {
+      "version": "1.2.3",
+      "date": "2026-11-26",
+      "highlight": "Executive Wallet with Income & Expense Cashflow across Monthly, Quarterly, and Yearly timeframes.",
+      "notes": [
+        "Executive Wallet with Income & Expense Cashflow across Monthly, Quarterly, and Yearly timeframes.",
+        "Google Calendar style multi-view master calendar (Month, Week, Day, Schedule).",
+        "Real-time bi-directional synchronization and cross-platform notification engine."
+      ],
+      "downloads": [
+        {
+          "platform": "android",
+          "fileName": "aureus-v1.2.3-android.apk",
+          "downloadUrl": "https://github.com/yousseflashin/habitflow-release/releases/download/v1.2.3/aureus-v1.2.3-android.apk",
+          "fileSize": "11.8 MB",
+          "sha256": "71d2e8ee727c6e17fc97768a302f49db67c544b40f8078fa7af1424481d4241c",
+          "installHint": "Requires Android 7.0 (API 24)+. Allow 'Install unknown apps' when prompted."
+        },
+        {
+          "platform": "linux",
+          "fileName": "aureus-v1.2.3-linux-x64.AppImage",
+          "downloadUrl": "https://github.com/yousseflashin/habitflow-release/releases/download/v1.2.3/aureus-v1.2.3-linux-x64.AppImage",
+          "fileSize": "142.9 MB",
+          "sha256": "aaa813475f6c753daaeb7207c39e4001e585fe9529748babf8d75c0164a2be15",
+          "installHint": "Make executable (chmod +x aureus-v1.2.3-linux-x64.AppImage) and double-click or run directly."
+        }
+      ]
+    },
+    {
+      "version": "1.2.2",
+      "date": "2026-11-26",
+      "highlight": "Executive Wallet with Income & Expense Cashflow across Monthly, Quarterly, and Yearly timeframes.",
+      "notes": [
+        "Executive Wallet with Income & Expense Cashflow across Monthly, Quarterly, and Yearly timeframes.",
+        "Google Calendar style multi-view master calendar (Month, Week, Day, Schedule).",
+        "Real-time bi-directional synchronization and cross-platform notification engine."
+      ],
+      "downloads": [
+        {
+          "platform": "android",
+          "fileName": "aureus-v1.2.2-android.apk",
+          "downloadUrl": "https://github.com/yousseflashin/habitflow-release/releases/download/v1.2.2/aureus-v1.2.2-android.apk",
+          "fileSize": "236.9 MB",
+          "sha256": "b0de79ee83ce47d326b8b8a7b1f528e2e015cd63a240a5a111e7927f834a9957",
+          "installHint": "Requires Android 7.0 (API 24)+. Allow 'Install unknown apps' when prompted."
+        },
+        {
+          "platform": "linux",
+          "fileName": "aureus-v1.2.2-linux-x64.zip",
+          "downloadUrl": "https://github.com/yousseflashin/habitflow-release/releases/download/v1.2.2/aureus-v1.2.2-linux-x64.zip",
+          "fileSize": "1.8 MB",
+          "sha256": "c703b659ee553e9356917e38e43638b4240c51e8fc236969d62838aa6309ddcd",
+          "installHint": "Extract the zip, then run ./install.sh (fetches Electron if needed), then ./habitflow.sh."
+        }
+      ]
+    },
+    {
+      "version": "1.2.1",
+      "date": "2026-11-25",
+      "highlight": "Executive Wallet with Income & Expense Cashflow across Monthly, Quarterly, and Yearly timeframes.",
+      "notes": [
+        "Executive Wallet with Income & Expense Cashflow across Monthly, Quarterly, and Yearly timeframes.",
+        "Google Calendar style multi-view master calendar (Month, Week, Day, Schedule).",
+        "Real-time bi-directional synchronization and cross-platform notification engine."
+      ],
+      "downloads": [
+        {
+          "platform": "android",
+          "fileName": "aureus-v1.2.1-android.apk",
+          "downloadUrl": "https://github.com/yousseflashin/habitflow-release/releases/download/v1.2.1/aureus-v1.2.1-android.apk",
+          "fileSize": "117.7 MB",
+          "sha256": "d1d5769d05ecca9a218bdaf0c2fbcd252bb2f7c7f008c7381725f8a5fc4c3250",
+          "installHint": "Requires Android 7.0 (API 24)+. Allow 'Install unknown apps' when prompted."
+        },
+        {
+          "platform": "linux",
+          "fileName": "aureus-v1.2.1-linux-x64.zip",
+          "downloadUrl": "https://github.com/yousseflashin/habitflow-release/releases/download/v1.2.1/aureus-v1.2.1-linux-x64.zip",
+          "fileSize": "1.8 MB",
+          "sha256": "140d0f5ad70888e37b49b17d349f76cb7920b298d3ec60826e078f92523783f4",
+          "installHint": "Extract the zip, then run ./install.sh (fetches Electron if needed), then ./habitflow.sh."
+        }
+      ]
+    },
+    {
+      "version": "1.2.0",
+      "date": "2026-11-25",
+      "highlight": "Executive Wallet with Income & Expense Cashflow across Monthly, Quarterly, and Yearly timeframes.",
+      "notes": [
+        "Executive Wallet with Income & Expense Cashflow across Monthly, Quarterly, and Yearly timeframes.",
+        "Google Calendar style multi-view master calendar (Month, Week, Day, Schedule).",
+        "Real-time bi-directional synchronization and cross-platform notification engine."
+      ],
+      "downloads": [
+        {
+          "platform": "android",
+          "fileName": "aureus-v1.2.0-android.apk",
+          "downloadUrl": "https://github.com/yousseflashin/habitflow-release/releases/download/v1.2.0/aureus-v1.2.0-android.apk",
+          "fileSize": "58.2 MB",
+          "sha256": "12fa5368e37ac176171dbd7bc817162225e55a3ea996746aa5ac30e7d283b6b1",
+          "installHint": "Requires Android 7.0 (API 24)+. Allow 'Install unknown apps' when prompted."
+        },
+        {
+          "platform": "linux",
+          "fileName": "aureus-v1.2.0-linux-x64.zip",
+          "downloadUrl": "https://github.com/yousseflashin/habitflow-release/releases/download/v1.2.0/aureus-v1.2.0-linux-x64.zip",
+          "fileSize": "1.8 MB",
+          "sha256": "ebd82e43188673f09069c381b36d916c6791e0272303408a5f755992408be06c",
+          "installHint": "Extract the zip, then run ./install.sh (fetches Electron if needed), then ./habitflow.sh."
+        }
+      ]
+    },
+    {
+      "version": "1.1.0",
+      "date": "2026-11-25",
+      "highlight": "Executive Wallet with Income & Expense Cashflow across Monthly, Quarterly, and Yearly timeframes.",
+      "notes": [
+        "Executive Wallet with Income & Expense Cashflow across Monthly, Quarterly, and Yearly timeframes.",
+        "Google Calendar style multi-view master calendar (Month, Week, Day, Schedule).",
+        "Local-first CRDT synchronization and cross-platform notification engine."
+      ],
+      "downloads": [
+        {
+          "platform": "android",
+          "fileName": "aureus-v1.1.0-android.apk",
+          "downloadUrl": "https://github.com/yousseflashin/habitflow-release/releases/download/v1.1.0/aureus-v1.1.0-android.apk",
+          "fileSize": "57.9 MB",
+          "sha256": "0d409082744553cf8770d88e89fc00737c3b69b9b0bb54105e58b2a73a5d5799",
+          "installHint": "Requires Android 7.0 (API 24)+. Allow 'Install unknown apps' when prompted."
+        },
+        {
+          "platform": "linux",
+          "fileName": "aureus-v1.1.0-linux-x64.zip",
+          "downloadUrl": "https://github.com/yousseflashin/habitflow-release/releases/download/v1.1.0/aureus-v1.1.0-linux-x64.zip",
+          "fileSize": "2.1 MB",
+          "sha256": "9f13c412ef9bffb2b6a3ac9019003c74fdd688dfb2e006b1a7667a5a449e8948",
+          "installHint": "Extract the zip, then run ./install.sh (fetches Electron if needed), then ./habitflow.sh."
+        }
+      ]
+    },
+    {
+      "version": "1.0.0",
+      "date": "2026-10-02",
+      "highlight": "First public build: Body / Mind / Spirit life progress, whole-life radar, and local-first sync.",
+      "notes": [
+        "Whole-Life model: every activity declares how it affects Body, Mind and Spirit",
+        "GitHub-style contribution calendar with 5 intensity levels, not a binary done/undone",
+        "Variable targets per activity (reps, minutes, glasses, km, %, custom units)",
+        "Unlimited same-day reminders with days-of-week, start/end dates and snooze",
+        "Body / Mind / Spirit visualisations: muscle map, brain, and spirit aura",
+        "Life attribute radar derived from accumulated activity, with diminishing returns",
+        "Bad-habit quitting kept first-class: relapse is logged, never erases history",
+        "Local-first storage (IndexedDB) with sync to your own MonsterASP SQL Server"
+      ],
+      "downloads": [
+        {
+          "platform": "android",
+          "fileName": "aureus-v1.0.0.apk",
+          "downloadUrl": "./downloads/aureus-v1.0.0.apk",
+          "fileSize": "4.6 MB",
+          "installHint": "Requires Android 7.0 (API 24)+. Allow 'Install unknown apps' when prompted."
+        },
+        {
+          "platform": "windows",
+          "fileName": "aureus-v1.0.0-win-x64.zip",
+          "downloadUrl": "./downloads/aureus-v1.0.0-win-x64.zip",
+          "fileSize": "—",
+          "installHint": "Extract the zip and run the bundled .exe. SmartScreen: More info > Run anyway."
+        }
+      ]
+    }
+  ]
+}
