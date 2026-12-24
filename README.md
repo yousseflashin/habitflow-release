@@ -2,25 +2,25 @@
 
 Official public releases, cross-platform packages, and release metadata for **NEXUS**.
 
-[![Latest Release](https://img.shields.io/badge/Release-v2.1.6-blue.svg?style=for-the-badge&logo=github)](https://github.com/yousseflashin/habitflow-release/releases)
-[![Android Download](https://img.shields.io/badge/Download-Android%20APK-brightgreen.svg?style=for-the-badge&logo=android)](https://github.com/yousseflashin/habitflow-release/releases/download/v2.1.6/nexus-v2.1.6-android.apk)
-[![Linux Download](https://img.shields.io/badge/Download-Linux%20AppImage-blue.svg?style=for-the-badge&logo=linux)](https://github.com/yousseflashin/habitflow-release/releases/download/v2.1.6/nexus-v2.1.6-linux-x64.AppImage)
+[![Latest Release](https://img.shields.io/badge/Release-v2.1.7-blue.svg?style=for-the-badge&logo=github)](https://github.com/yousseflashin/habitflow-release/releases)
+[![Android Download](https://img.shields.io/badge/Download-Android%20APK-brightgreen.svg?style=for-the-badge&logo=android)](https://github.com/yousseflashin/habitflow-release/releases/download/v2.1.7/nexus-v2.1.7-android.apk)
+[![Linux Download](https://img.shields.io/badge/Download-Linux%20AppImage-blue.svg?style=for-the-badge&logo=linux)](https://github.com/yousseflashin/habitflow-release/releases/download/v2.1.7/nexus-v2.1.7-linux-x64.AppImage)
 
 ---
 
-## 📥 Current Stable Release: v2.1.6 (2026-12-22)
+## 📥 Current Stable Release: v2.1.7 (2026-12-24)
 
 ### Download Packages
 
 | Platform | Package File | Size | SHA-256 Checksum | Official GitHub Release Download |
 | :--- | :--- | :--- | :--- | :--- |
-| **ANDROID** | `nexus-v2.1.6-android.apk` | 11.9 MB | `1d8fecca55d24618…` | [Download nexus-v2.1.6-android.apk](https://github.com/yousseflashin/habitflow-release/releases/download/v2.1.6/nexus-v2.1.6-android.apk) |
-| **LINUX** | `nexus-v2.1.6-linux-x64.AppImage` | 142.5 MB | `b860cd3a8368e209…` | [Download nexus-v2.1.6-linux-x64.AppImage](https://github.com/yousseflashin/habitflow-release/releases/download/v2.1.6/nexus-v2.1.6-linux-x64.AppImage) |
+| **ANDROID** | `nexus-v2.1.7-android.apk` | 11.9 MB | `86275c2b36931e26…` | [Download nexus-v2.1.7-android.apk](https://github.com/yousseflashin/habitflow-release/releases/download/v2.1.7/nexus-v2.1.7-android.apk) |
+| **LINUX** | `nexus-v2.1.7-linux-x64.AppImage` | 142.5 MB | `2eca1b1b9b3a98a1…` | [Download nexus-v2.1.7-linux-x64.AppImage](https://github.com/yousseflashin/habitflow-release/releases/download/v2.1.7/nexus-v2.1.7-linux-x64.AppImage) |
 
 ---
 
 ## 📱 Android Installation Guide
-1. Download [**nexus-v2.1.6-android.apk**](https://github.com/yousseflashin/habitflow-release/releases/download/v2.1.6/nexus-v2.1.6-android.apk).
+1. Download [**nexus-v2.1.7-android.apk**](https://github.com/yousseflashin/habitflow-release/releases/download/v2.1.7/nexus-v2.1.7-android.apk).
 2. Open the downloaded file on your Android device.
 3. If prompted with *"For your security, your phone is not allowed to install unknown apps from this source"*, tap **Settings** and enable **"Allow from this source"**.
 4. Tap **Install** and launch NEXUS.
@@ -28,19 +28,19 @@ Official public releases, cross-platform packages, and release metadata for **NE
 ---
 
 ## 💻 Linux Desktop Installation Guide (Fedora, Ubuntu, Debian, Arch)
-1. Download standalone [**nexus-v2.1.6-linux-x64.AppImage**](https://github.com/yousseflashin/habitflow-release/releases/download/v2.1.6/nexus-v2.1.6-linux-x64.AppImage).
+1. Download standalone [**nexus-v2.1.7-linux-x64.AppImage**](https://github.com/yousseflashin/habitflow-release/releases/download/v2.1.7/nexus-v2.1.7-linux-x64.AppImage).
 2. Grant execution permission:
    ```bash
-   chmod +x nexus-v2.1.6-linux-x64.AppImage
+   chmod +x nexus-v2.1.7-linux-x64.AppImage
    ```
 3. Double-click or launch directly:
    ```bash
-   ./nexus-v2.1.6-linux-x64.AppImage
+   ./nexus-v2.1.7-linux-x64.AppImage
    ```
 
 ---
 
-## 📋 Release Notes for v2.1.6
+## 📋 Release Notes for v2.1.7
 - Executive Wallet with Income & Expense Cashflow across Monthly, Quarterly, and Yearly timeframes.
 - Google Calendar style multi-view master calendar (Month, Week, Day, Schedule).
 - Real-time bi-directional synchronization and cross-platform notification engine.
